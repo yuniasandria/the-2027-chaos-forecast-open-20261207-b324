@@ -11,8 +11,8 @@ import os
 from pathlib import Path
 
 ENTRY_LINE = (
-    "In March 2027 my landlord texts \"rent's up 40%\" at 7 a.m. "
-    "\u2014 I reply \"cool, which one of us moves into the car first?\""
+    "The bus fare doubled to $7.50 overnight, so I told the driver "
+    "\"I'll walk \u2014 it's only nine miles and my shoes are paid off.\""
 )
 
 GATE_MIN = 1
